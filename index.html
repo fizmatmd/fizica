@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fizică. Astronomie</title>
+<meta name="claude:search" content="Pagină de pornire pentru disciplina Fizică. Astronomie, pe fundal deschis, albastru-lavandă, cu un video al unui laborator de fizică care rulează continuu în centru. Logoul animat stă în colț, pe fundal transparent, și se înclină spre cursor. Două butoane duc la manualele de fizică și la lucrările de laborator, iar sub video se schimbă mesaje inspiraționale. Portal, hub sau landing page în română, rusă și engleză.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,700;0,800;0,900;1,500&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9eef8;--ink:#14213a;--mut:#46557a;--g:linear-gradient(100deg,#19c6f5 0%,#2f7cf6 28%,#7b3ff2 55%,#d33fe0 76%,#ff9a1f 100%)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(55% 50% at 12% 8%,rgba(25,198,245,.28),transparent 70%),radial-gradient(50% 45% at 92% 90%,rgba(123,63,242,.22),transparent 70%),radial-gradient(40% 35% at 88% 8%,rgba(255,154,31,.18),transparent 70%),linear-gradient(180deg,#f3f6fc,#e4eaf6);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.logo{position:fixed;left:clamp(6px,1.4vw,26px);top:clamp(4px,1vw,16px);width:clamp(110px,13vw,220px);aspect-ratio:1;perspective:700px;z-index:4;display:block}
+.logo canvas{width:100%;height:100%;display:block;will-change:transform;filter:drop-shadow(0 8px 18px rgba(47,124,246,.3))}
+.logo video{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.lang{position:fixed;top:clamp(10px,1.2vw,20px);right:clamp(10px,1.6vw,28px);display:flex;gap:4px;padding:4px;border-radius:99px;background:rgba(255,255,255,.7);border:1px solid rgba(20,33,58,.1);box-shadow:0 8px 24px -12px rgba(20,33,58,.4);backdrop-filter:blur(10px);z-index:5}
+.lang button{min-width:44px;height:36px;border:0;border-radius:99px;background:none;font:700 13px Inter,sans-serif;color:var(--mut);cursor:pointer}
+.lang button.on{background:#14213a;color:#fff}
+.lang button:focus-visible{outline:2px solid #19c6f5}
+header{text-align:center;padding:clamp(18px,2.6vh,34px) clamp(110px,13vw,240px) 0}
+h1{margin:0;font:900 clamp(34px,4.6vw,72px)/1.04 "Exo 2",Inter,sans-serif;letter-spacing:-.01em;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 22px rgba(123,63,242,.25))}
+.sub{margin:clamp(6px,1vh,12px) auto 0;font:600 clamp(15px,1.35vw,21px)/1.35 Inter,sans-serif;color:var(--mut);max-width:62ch;text-wrap:balance}
+</style>
+<div class="logo" aria-hidden="true"><canvas id="lg" width="400" height="400"></canvas><video id="lv" src="logo.mp4" muted loop playsinline autoplay preload="auto"></video></div>
+<div class="lang" role="group" aria-label="Limba"><button data-l="ro">RO</button><button data-l="ru">RU</button><button data-l="en">EN</button></div>
+<header>
+  <h1 data-t="h1">Fizică. Astronomie</h1>
+  <p class="sub" data-t="sub">Lucrări de laborator și manuale interactive pentru gimnaziu și liceu</p>
+</header>
+
+<style>
+main{display:grid;justify-items:center;padding:clamp(14px,2.4vh,28px) 16px 0}
+.film{position:relative;width:min(94vw,calc((100vh - 290px)*16/9),1280px);min-width:min(94vw,560px);aspect-ratio:16/9;border-radius:clamp(16px,1.6vw,28px);overflow:hidden;box-shadow:0 30px 70px -28px rgba(47,90,180,.55),0 0 0 1px rgba(255,255,255,.6)}
+.film::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:var(--g);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.75;pointer-events:none}
+.film video{display:block;width:100%;height:100%;object-fit:cover;background:#0b1426}
+.film .shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,18,36,.32) 100%);pointer-events:none}
+.btns{position:absolute;left:0;right:0;top:62%;display:flex;justify-content:center;gap:clamp(12px,2vw,28px);flex-wrap:wrap;padding:0 16px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:clamp(12px,1.2vw,18px) clamp(22px,2.2vw,36px) clamp(12px,1.2vw,18px) clamp(14px,1.3vw,20px);border-radius:99px;text-decoration:none;color:#fff;font:900 clamp(21px,2.15vw,34px)/1.1 "Exo 2",Inter,sans-serif;text-shadow:0 2px 3px rgba(0,0,0,.55),0 0 18px rgba(10,20,45,.65);background:rgba(255,255,255,.1);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);box-shadow:0 14px 34px -16px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.35);transition:transform .25s,box-shadow .25s,background .25s}
+.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:var(--g);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.btn .ic{width:clamp(42px,3.6vw,58px);height:clamp(42px,3.6vw,58px);border-radius:50%;display:grid;place-items:center;background:var(--g);flex:none}
+.btn svg{width:58%;height:58%;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn .ar{opacity:.7;transition:transform .25s,opacity .25s}
+.btn:hover,.btn:focus-visible{transform:translateY(-4px);background:rgba(255,255,255,.22);box-shadow:0 22px 50px -14px rgba(123,63,242,.75),inset 0 0 0 1px rgba(255,255,255,.6);outline:none}
+.btn:hover .ar,.btn:focus-visible .ar{transform:translateX(4px);opacity:1}
+.quote{margin:clamp(12px,2vh,22px) auto 0;max-width:min(94vw,900px);text-align:center;min-height:3.4em}
+.quote blockquote{margin:0;font:italic 500 clamp(16px,1.35vw,21px)/1.35 "Exo 2",Inter,sans-serif;color:var(--ink);transition:opacity .7s,transform .7s}
+.quote blockquote.out{opacity:0;transform:translateY(6px)}
+.quote cite{font:700 13px Inter,sans-serif;font-style:normal;color:#6a33e0;margin-left:.6em;white-space:nowrap}
+</style>
+<main>
+  <div class="film">
+    <video id="lab" src="lab.mp4" poster="poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="Laborator de fizică animat"></video>
+    <div class="shade"></div>
+    <nav class="btns" aria-label="Pagini">
+      <a class="btn" href="https://sergiugod.github.io/manualefizica/"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg></span><span data-t="b1">Manuale de fizică</span><span class="ar">→</span></a>
+      <a class="btn" href="https://sergiugod.github.io/fizicalab/"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.5L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.5V3"/><path d="M7.5 15h9"/></svg></span><span data-t="b2">Lucrări de laborator</span><span class="ar">→</span></a>
+    </nav>
+  </div>
+  <div class="quote" aria-live="polite"><blockquote id="q"><span id="qt"></span><cite id="qa"></cite></blockquote></div>
+</main>
+
+<style>
+footer{text-align:center;padding:clamp(8px,1.6vh,18px) 16px clamp(14px,2vh,22px);font:600 13.5px/1.5 Inter,sans-serif;color:var(--mut)}
+footer b{color:var(--ink);font-weight:700}
+@media (max-width:760px){
+  header{padding:96px 18px 0}
+  .logo{width:84px}
+  .film{width:94vw;min-width:0;overflow:visible;aspect-ratio:auto;box-shadow:none}
+  .film video{aspect-ratio:16/9;height:auto;border-radius:16px;box-shadow:0 20px 50px -24px rgba(47,124,246,.7)}
+  .film::after,.film .shade{display:none}
+  .btns{position:static;flex-direction:column;align-items:stretch;padding:16px 0 0}
+  .btn .ar{margin-left:auto}
+  .btn{background:rgba(20,33,58,.82);font-size:21px;text-shadow:none}
+}
+</style>
+<footer>© 2026 · <span data-t="h1">Fizică. Astronomie</span> · <b>Sergiu Godovaniuc</b> · <b>Godovaniuc Ana</b></footer>
+
+<script>
+{
+const T={
+ro:{h1:'Fizică. Astronomie',sub:'Lucrări de laborator și manuale interactive pentru gimnaziu și liceu',b1:'Manuale de fizică',b2:'Lucrări de laborator',
+ q:[['Cartea naturii este scrisă în limbajul matematicii.','Galileo Galilei'],['Dacă am văzut mai departe, este pentru că am stat pe umerii unor giganți.','Isaac Newton'],['Imaginația este mai importantă decât cunoașterea.','Albert Einstein'],['Fiecare măsurare este o întrebare pusă naturii.','FizicaLab'],['Privește cerul, întreabă „de ce?” și caută răspunsul prin experiment.','FizicaLab'],['O greșeală în laborator nu e un eșec, ci o dată nouă despre lume.','FizicaLab']]},
+ru:{h1:'Физика. Астрономия',sub:'Лабораторные работы и интерактивные учебники для гимназии и лицея',b1:'Учебники физики',b2:'Лабораторные работы',
+ q:[['Книга природы написана на языке математики.','Галилео Галилей'],['Если я видел дальше других, то потому, что стоял на плечах гигантов.','Исаак Ньютон'],['Воображение важнее знания.','Альберт Эйнштейн'],['Каждое измерение — это вопрос, заданный природе.','FizicaLab'],['Смотри на небо, спрашивай «почему?» и ищи ответ в опыте.','FizicaLab'],['Ошибка в лаборатории — не провал, а новые данные о мире.','FizicaLab']]},
+en:{h1:'Physics. Astronomy',sub:'Lab work and interactive textbooks for middle and high school',b1:'Physics textbooks',b2:'Laboratory work',
+ q:[['The book of nature is written in the language of mathematics.','Galileo Galilei'],['If I have seen further, it is by standing on the shoulders of giants.','Isaac Newton'],['Imagination is more important than knowledge.','Albert Einstein'],['Every measurement is a question asked of nature.','FizicaLab'],['Look at the sky, ask “why?” and find the answer by experiment.','FizicaLab'],['A mistake in the lab is not a failure, but new data about the world.','FizicaLab']]}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lang='ro';
+try{const s=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lab-lang');if(T[s])lang=s}catch(e){}
+
+/* citatele se schimbă la 8 secunde */
+let qi=0;
+function showQ(i,anim){const Q=T[lang].q;qi=(i+Q.length)%Q.length;const b=$('#q');
+  const put=()=>{$('#qt').textContent='„'+Q[qi][0]+'”';$('#qa').textContent='— '+Q[qi][1];b.classList.remove('out')};
+  if(anim&&!reduce){b.classList.add('out');setTimeout(put,650)}else put()}
+function setLang(l){lang=l;document.documentElement.lang=l;try{localStorage.setItem('lab-lang',l)}catch(e){}
+  $$('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(typeof v==='string')e.textContent=v});
+  $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.title=T[l].h1;showQ(qi,false)}
+$$('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+setLang(lang);
+if(!reduce)setInterval(()=>showQ(qi+1,true),8000);
+
+/* videoclipurile pornesc fără sunet și rulează continuu */
+const lab=$('#lab'),lv=$('#lv');
+for(const v of[lab,lv]){v.muted=true;const go=()=>v.play().catch(()=>{});go();v.addEventListener('pause',()=>{if(!document.hidden)go()})}
+addEventListener('pointerdown',()=>{lab.play().catch(()=>{});lv.play().catch(()=>{})},{once:true});
+
+/* logoul: fundalul închis al videoclipului devine transparent */
+const cv=$('#lg'),cx=cv.getContext('2d',{willReadFrequently:true}),BG=[12,19,33];
+let canKey=true;
+function key(){if(lv.readyState<2)return;cx.clearRect(0,0,400,400);cx.drawImage(lv,0,0,400,400);if(!canKey)return;
+  try{const im=cx.getImageData(0,0,400,400),d=im.data;
+    for(let i=0;i<d.length;i+=4){const r=d[i],g=d[i+1],b=d[i+2],m=Math.max(r-BG[0],g-BG[1],b-BG[2]);
+      let a=(m-14)/62;a=a<0?0:a>1?1:a;
+      if(a>0&&a<1){d[i]=Math.min(255,(r-BG[0]*(1-a))/a);d[i+1]=Math.min(255,(g-BG[1]*(1-a))/a);d[i+2]=Math.min(255,(b-BG[2]*(1-a))/a)}
+      d[i+3]=a*255}
+    cx.putImageData(im,0,0)}catch(e){canKey=false}}
+if('requestVideoFrameCallback' in HTMLVideoElement.prototype){const f=()=>{key();lv.requestVideoFrameCallback(f)};lv.requestVideoFrameCallback(f)}
+else{const f=()=>{key();requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+/* logoul se îndreaptă spre cursor (3D) */
+let tx=0,ty=0,rx=0,ry=0,moved=false;
+addEventListener('pointermove',e=>{moved=true;const b=cv.getBoundingClientRect(),dx=e.clientX-(b.left+b.width/2),dy=e.clientY-(b.top+b.height/2);
+  const k=Math.max(.35,Math.min(1,Math.hypot(dx,dy)/600));ty=Math.max(-24,Math.min(24,dx/22))*k;tx=Math.max(-24,Math.min(24,-dy/22))*k},{passive:true});
+function tilt(t){if(!moved){ty=Math.sin(t/1600)*14;tx=Math.cos(t/2100)*8}
+  rx+=(tx-rx)*.08;ry+=(ty-ry)*.08;cv.style.transform=`rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;requestAnimationFrame(tilt)}
+if(!reduce)requestAnimationFrame(tilt);
+}
+</script>
+</body>
+</html>
